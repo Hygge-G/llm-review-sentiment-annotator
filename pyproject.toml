@@ -1,0 +1,16 @@
+[project]
+name = "llm-review-sentiment-annotator"
+version = "0.1.0"
+description = "Browser automation tool for small-scale LLM-based review sentiment annotation."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Hygge-G"}]
+dependencies = [
+    "DrissionPage>=4.0.0",
+    "pandas>=2.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Hygge-G/llm-review-sentiment-annotator"
+Repository = "https://github.com/Hygge-G/llm-review-sentiment-annotator"
